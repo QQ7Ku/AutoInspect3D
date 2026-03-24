@@ -1,0 +1,304 @@
+[
+  {
+    "id": "step_01",
+    "label": "查车辆对称性",
+    "category": "instruction",
+    "target_mode": "instruction",
+    "target_name": "vehicle_symmetry",
+    "hotspot_position": null,
+    "status": "",
+    "order": 1,
+    "notes": "目视对比左右侧整体对称性。"
+  },
+  {
+    "id": "step_02",
+    "label": "取车顶为漆面基准值",
+    "category": "instruction",
+    "target_mode": "instruction",
+    "target_name": "roof_paint_reference",
+    "hotspot_position": null,
+    "status": "",
+    "order": 2,
+    "notes": "记录车顶漆面基准状态。"
+  },
+  {
+    "id": "step_03",
+    "label": "检查前左右纵梁",
+    "category": "structure",
+    "target_mode": "hotspot",
+    "target_name": "front_longitudinal_beams",
+    "hotspot_position": [0.0, 0.5, 1.4],
+    "status": "",
+    "order": 3
+  },
+  {
+    "id": "step_04",
+    "label": "检查右前悬挂减震器部位",
+    "category": "structure",
+    "target_mode": "hotspot",
+    "target_name": "front_right_shock",
+    "hotspot_position": [1.0, 0.6, 1.2],
+    "status": "",
+    "order": 4
+  },
+  {
+    "id": "step_05",
+    "label": "检查左前悬挂减震器部位",
+    "category": "structure",
+    "target_mode": "hotspot",
+    "target_name": "front_left_shock",
+    "hotspot_position": [-1.0, 0.6, 1.2],
+    "status": "",
+    "order": 5
+  },
+  {
+    "id": "step_06",
+    "label": "检查右后悬挂减震器部位",
+    "category": "structure",
+    "target_mode": "hotspot",
+    "target_name": "rear_right_shock",
+    "hotspot_position": [1.0, 0.6, -1.2],
+    "status": "",
+    "order": 6
+  },
+  {
+    "id": "step_07",
+    "label": "检查左后悬挂减震器部位",
+    "category": "structure",
+    "target_mode": "hotspot",
+    "target_name": "rear_left_shock",
+    "hotspot_position": [-1.0, 0.6, -1.2],
+    "status": "",
+    "order": 7
+  },
+  {
+    "id": "step_08",
+    "label": "检查右A柱漆面",
+    "category": "pillar",
+    "target_mode": "hotspot",
+    "target_name": "right_a_pillar_paint",
+    "hotspot_position": [0.95, 1.2, 1.0],
+    "status": "",
+    "order": 8
+  },
+  {
+    "id": "step_09",
+    "label": "检查右A柱焊点胶条",
+    "category": "pillar",
+    "target_mode": "hotspot",
+    "target_name": "right_a_pillar_weld_strip",
+    "hotspot_position": [1.0, 1.15, 0.95],
+    "status": "",
+    "order": 9
+  },
+  {
+    "id": "step_10",
+    "label": "检查右B柱漆面",
+    "category": "pillar",
+    "target_mode": "hotspot",
+    "target_name": "right_b_pillar_paint",
+    "hotspot_position": [1.0, 1.25, 0.1],
+    "status": "",
+    "order": 10
+  },
+  {
+    "id": "step_11",
+    "label": "检查右B柱焊点胶条",
+    "category": "pillar",
+    "target_mode": "hotspot",
+    "target_name": "right_b_pillar_weld_strip",
+    "hotspot_position": [1.02, 1.2, 0.05],
+    "status": "",
+    "order": 11
+  },
+  {
+    "id": "step_12",
+    "label": "检查右C柱漆面",
+    "category": "pillar",
+    "target_mode": "hotspot",
+    "target_name": "right_c_pillar_paint",
+    "hotspot_position": [0.95, 1.2, -0.95],
+    "status": "",
+    "order": 12
+  },
+  {
+    "id": "step_13",
+    "label": "检查右C柱焊点胶条",
+    "category": "pillar",
+    "target_mode": "hotspot",
+    "target_name": "right_c_pillar_weld_strip",
+    "hotspot_position": [1.0, 1.1, -1.0],
+    "status": "",
+    "order": 13
+  },
+  {
+    "id": "step_14",
+    "label": "检查左A柱漆面",
+    "category": "pillar",
+    "target_mode": "hotspot",
+    "target_name": "left_a_pillar_paint",
+    "hotspot_position": [-0.95, 1.2, 1.0],
+    "status": "",
+    "order": 14
+  },
+  {
+    "id": "step_15",
+    "label": "检查左A柱焊点胶条",
+    "category": "pillar",
+    "target_mode": "hotspot",
+    "target_name": "left_a_pillar_weld_strip",
+    "hotspot_position": [-1.0, 1.15, 0.95],
+    "status": "",
+    "order": 15
+  },
+  {
+    "id": "step_16",
+    "label": "检查左B柱漆面",
+    "category": "pillar",
+    "target_mode": "hotspot",
+    "target_name": "left_b_pillar_paint",
+    "hotspot_position": [-1.0, 1.25, 0.1],
+    "status": "",
+    "order": 16
+  },
+  {
+    "id": "step_17",
+    "label": "检查左B柱焊点胶条",
+    "category": "pillar",
+    "target_mode": "hotspot",
+    "target_name": "left_b_pillar_weld_strip",
+    "hotspot_position": [-1.02, 1.2, 0.05],
+    "status": "",
+    "order": 17
+  },
+  {
+    "id": "step_18",
+    "label": "检查左C柱漆面",
+    "category": "pillar",
+    "target_mode": "hotspot",
+    "target_name": "left_c_pillar_paint",
+    "hotspot_position": [-0.95, 1.2, -0.95],
+    "status": "",
+    "order": 18
+  },
+  {
+    "id": "step_19",
+    "label": "检查左C柱焊点胶条",
+    "category": "pillar",
+    "target_mode": "hotspot",
+    "target_name": "left_c_pillar_weld_strip",
+    "hotspot_position": [-1.0, 1.1, -1.0],
+    "status": "",
+    "order": 19
+  },
+  {
+    "id": "step_20",
+    "label": "检查引擎盖",
+    "category": "exterior",
+    "target_mode": "mesh",
+    "target_name": "hood",
+    "hotspot_position": [0.0, 1.0, 1.7],
+    "status": "",
+    "order": 20
+  },
+  {
+    "id": "step_21",
+    "label": "检查右前翼子板",
+    "category": "exterior",
+    "target_mode": "mesh",
+    "target_name": "right_front_fender",
+    "hotspot_position": [1.1, 0.9, 1.35],
+    "status": "",
+    "order": 21
+  },
+  {
+    "id": "step_22",
+    "label": "检查右前门",
+    "category": "exterior",
+    "target_mode": "mesh",
+    "target_name": "right_front_door",
+    "hotspot_position": [1.15, 0.95, 0.6],
+    "status": "",
+    "order": 22
+  },
+  {
+    "id": "step_23",
+    "label": "检查右后门",
+    "category": "exterior",
+    "target_mode": "mesh",
+    "target_name": "right_rear_door",
+    "hotspot_position": [1.15, 0.95, -0.4],
+    "status": "",
+    "order": 23
+  },
+  {
+    "id": "step_24",
+    "label": "检查右后翼子板",
+    "category": "exterior",
+    "target_mode": "mesh",
+    "target_name": "right_rear_fender",
+    "hotspot_position": [1.1, 0.9, -1.3],
+    "status": "",
+    "order": 24
+  },
+  {
+    "id": "step_25",
+    "label": "检查后备箱",
+    "category": "exterior",
+    "target_mode": "mesh",
+    "target_name": "trunk",
+    "hotspot_position": [0.0, 1.0, -1.8],
+    "status": "",
+    "order": 25
+  },
+  {
+    "id": "step_26",
+    "label": "检查左后翼子板",
+    "category": "exterior",
+    "target_mode": "mesh",
+    "target_name": "left_rear_fender",
+    "hotspot_position": [-1.1, 0.9, -1.3],
+    "status": "",
+    "order": 26
+  },
+  {
+    "id": "step_27",
+    "label": "检查左后门",
+    "category": "exterior",
+    "target_mode": "mesh",
+    "target_name": "left_rear_door",
+    "hotspot_position": [-1.15, 0.95, -0.4],
+    "status": "",
+    "order": 27
+  },
+  {
+    "id": "step_28",
+    "label": "检查左前门",
+    "category": "exterior",
+    "target_mode": "mesh",
+    "target_name": "left_front_door",
+    "hotspot_position": [-1.15, 0.95, 0.6],
+    "status": "",
+    "order": 28
+  },
+  {
+    "id": "step_29",
+    "label": "检查左前翼子板",
+    "category": "exterior",
+    "target_mode": "mesh",
+    "target_name": "left_front_fender",
+    "hotspot_position": [-1.1, 0.9, 1.35],
+    "status": "",
+    "order": 29
+  },
+  {
+    "id": "step_30",
+    "label": "检查车顶",
+    "category": "exterior",
+    "target_mode": "mesh",
+    "target_name": "roof",
+    "hotspot_position": [0.0, 1.6, 0.0],
+    "status": "",
+    "order": 30
+  }
+]

@@ -1,0 +1,209 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="PackedScene" path="res://scenes/ui/edit_step_dialog.tscn" id="1"]
+
+[node name="InspectionUI" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="TopBar" type="PanelContainer" parent="."]
+layout_mode = 1
+anchor_right = 1.0
+offset_bottom = 100.0
+grow_horizontal = 2
+
+[node name="TopMargin" type="MarginContainer" parent="TopBar"]
+layout_mode = 2
+theme_override_constants/margin_left = 16
+theme_override_constants/margin_top = 10
+theme_override_constants/margin_right = 16
+theme_override_constants/margin_bottom = 10
+
+[node name="TopColumn" type="VBoxContainer" parent="TopBar/TopMargin"]
+layout_mode = 2
+theme_override_constants/separation = 4
+
+[node name="TopRow" type="HBoxContainer" parent="TopBar/TopMargin/TopColumn"]
+layout_mode = 2
+theme_override_constants/separation = 16
+
+[node name="CurrentStepLabel" type="Label" parent="TopBar/TopMargin/TopColumn/TopRow"]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "当前步骤：未加载"
+vertical_alignment = 1
+
+[node name="ProgressLabel" type="Label" parent="TopBar/TopMargin/TopColumn/TopRow"]
+layout_mode = 2
+text = "进度：0/0"
+horizontal_alignment = 2
+vertical_alignment = 1
+
+[node name="StatusLabel" type="Label" parent="TopBar/TopMargin/TopColumn"]
+layout_mode = 2
+text = "当前状态：未标记"
+modulate = Color(0.8, 0.84, 0.95, 1)
+
+[node name="MainContent" type="MarginContainer" parent="."]
+layout_mode = 1
+anchor_top = 0.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = 108.0
+offset_bottom = -132.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 16
+theme_override_constants/margin_top = 8
+theme_override_constants/margin_right = 16
+theme_override_constants/margin_bottom = 8
+
+[node name="ContentRow" type="HBoxContainer" parent="MainContent"]
+layout_mode = 2
+theme_override_constants/separation = 16
+
+[node name="IssuePanel" type="PanelContainer" parent="MainContent/ContentRow"]
+custom_minimum_size = Vector2(300, 0)
+layout_mode = 2
+
+[node name="IssueMargin" type="MarginContainer" parent="MainContent/ContentRow/IssuePanel"]
+layout_mode = 2
+theme_override_constants/margin_left = 14
+theme_override_constants/margin_top = 14
+theme_override_constants/margin_right = 14
+theme_override_constants/margin_bottom = 14
+
+[node name="IssueColumn" type="VBoxContainer" parent="MainContent/ContentRow/IssuePanel/IssueMargin"]
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="IssueTitle" type="Label" parent="MainContent/ContentRow/IssuePanel/IssueMargin/IssueColumn"]
+layout_mode = 2
+text = "问题部位"
+
+[node name="IssueSummaryLabel" type="Label" parent="MainContent/ContentRow/IssuePanel/IssueMargin/IssueColumn"]
+layout_mode = 2
+text = "轻伤 / 严重部位会显示在这里"
+autowrap_mode = 3
+modulate = Color(0.8, 0.84, 0.95, 0.8)
+
+[node name="IssueScroll" type="ScrollContainer" parent="MainContent/ContentRow/IssuePanel/IssueMargin/IssueColumn"]
+custom_minimum_size = Vector2(0, 200)
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="IssueList" type="VBoxContainer" parent="MainContent/ContentRow/IssuePanel/IssueMargin/IssueColumn/IssueScroll"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 8
+
+[node name="ViewportSpacer" type="Control" parent="MainContent/ContentRow"]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="ChecklistPanel" type="PanelContainer" parent="MainContent/ContentRow"]
+custom_minimum_size = Vector2(340, 0)
+layout_mode = 2
+
+[node name="ChecklistMargin" type="MarginContainer" parent="MainContent/ContentRow/ChecklistPanel"]
+layout_mode = 2
+theme_override_constants/margin_left = 14
+theme_override_constants/margin_top = 14
+theme_override_constants/margin_right = 14
+theme_override_constants/margin_bottom = 14
+
+[node name="ChecklistColumn" type="VBoxContainer" parent="MainContent/ContentRow/ChecklistPanel/ChecklistMargin"]
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="ChecklistTitle" type="Label" parent="MainContent/ContentRow/ChecklistPanel/ChecklistMargin/ChecklistColumn"]
+layout_mode = 2
+text = "检查清单"
+
+[node name="ChecklistSummaryLabel" type="Label" parent="MainContent/ContentRow/ChecklistPanel/ChecklistMargin/ChecklistColumn"]
+layout_mode = 2
+text = "按步骤顺序展示全部项目"
+autowrap_mode = 3
+modulate = Color(0.8, 0.84, 0.95, 0.8)
+
+[node name="ChecklistScroll" type="ScrollContainer" parent="MainContent/ContentRow/ChecklistPanel/ChecklistMargin/ChecklistColumn"]
+custom_minimum_size = Vector2(0, 200)
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="ChecklistList" type="VBoxContainer" parent="MainContent/ContentRow/ChecklistPanel/ChecklistMargin/ChecklistColumn/ChecklistScroll"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 8
+
+[node name="BottomPanel" type="PanelContainer" parent="."]
+layout_mode = 1
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = -124.0
+grow_horizontal = 2
+grow_vertical = 0
+
+[node name="BottomMargin" type="MarginContainer" parent="BottomPanel"]
+layout_mode = 2
+theme_override_constants/margin_left = 16
+theme_override_constants/margin_top = 10
+theme_override_constants/margin_right = 16
+theme_override_constants/margin_bottom = 10
+
+[node name="BottomColumn" type="VBoxContainer" parent="BottomPanel/BottomMargin"]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="HintLabel" type="Label" parent="BottomPanel/BottomMargin/BottomColumn"]
+layout_mode = 2
+text = "请先点选当前目标，再标记状态"
+horizontal_alignment = 1
+modulate = Color(1, 0.82, 0.35, 1)
+visible = false
+
+[node name="BottomRow" type="HBoxContainer" parent="BottomPanel/BottomMargin/BottomColumn"]
+layout_mode = 2
+theme_override_constants/separation = 12
+alignment = 1
+
+[node name="NormalButton" type="Button" parent="BottomPanel/BottomMargin/BottomColumn/BottomRow"]
+layout_mode = 2
+text = "正常"
+
+[node name="MinorButton" type="Button" parent="BottomPanel/BottomMargin/BottomColumn/BottomRow"]
+layout_mode = 2
+text = "轻伤"
+
+[node name="SevereButton" type="Button" parent="BottomPanel/BottomMargin/BottomColumn/BottomRow"]
+layout_mode = 2
+text = "严重"
+
+[node name="PrevButton" type="Button" parent="BottomPanel/BottomMargin/BottomColumn/BottomRow"]
+layout_mode = 2
+text = "上一步"
+
+[node name="NextButton" type="Button" parent="BottomPanel/BottomMargin/BottomColumn/BottomRow"]
+layout_mode = 2
+text = "下一步"
+
+[node name="ResetButton" type="Button" parent="BottomPanel/BottomMargin/BottomColumn/BottomRow"]
+layout_mode = 2
+text = "重置"
+
+[node name="ModalOverlay" type="ColorRect" parent="."]
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 0.45)
+
+[node name="EditStepDialog" parent="ModalOverlay" instance=ExtResource("1")]
